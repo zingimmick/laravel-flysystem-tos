@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 3.0.0 - 2026-12-11
+
+<!-- Release notes generated using configuration in .github/release.yml at 3.x -->
+### What's Changed
+
+#### Other Changes
+
+* Bump minimum version of PHP to 8.2 by @zingimmick in https://github.com/zingimmick/laravel-flysystem-tos/pull/52
+* Support for PHP 8.6 by @zingimmick in https://github.com/zingimmick/laravel-flysystem-tos/pull/53
+
+**Full Changelog**: https://github.com/zingimmick/laravel-flysystem-tos/compare/2.2.0...3.0.0
+
 ## 2.2.0 - 2026-03-18
 
 <!-- Release notes generated using configuration in .github/release.yml at 2.x -->
@@ -14,7 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Support for PHPUnit 12 by @zingimmick in https://github.com/zingimmick/laravel-flysystem-tos/pull/30
 * Support for PHP 8.5 by @zingimmick in https://github.com/zingimmick/laravel-flysystem-tos/pull/39
-* Update license copyright year(s) by @github-actions[bot] in https://github.com/zingimmick/laravel-flysystem-tos/pull/42
+* Update license copyright year(s) by @github-actions\[bot\] in https://github.com/zingimmick/laravel-flysystem-tos/pull/42
 * Support for Laravel 13 by @zingimmick in https://github.com/zingimmick/laravel-flysystem-tos/pull/45
 
 **Full Changelog**: https://github.com/zingimmick/laravel-flysystem-tos/compare/2.1.0...2.2.0
