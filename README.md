@@ -2,22 +2,23 @@
 
 TOS storage filesystem for Laravel based on [zing/flysystem-tos](https://github.com/zingimmick/flysystem-tos)
 
-[![Build Status](https://github.com/zingimmick/laravel-flysystem-tos/actions/workflows/tests.yml/badge.svg?branch=2.x)](https://github.com/zingimmick/laravel-flysystem-tos/actions)
-[![Code Coverage](https://codecov.io/gh/zingimmick/laravel-flysystem-tos/branch/2.x/graph/badge.svg)](https://codecov.io/gh/zingimmick/laravel-flysystem-tos)
+[![Build Status](https://github.com/zingimmick/laravel-flysystem-tos/actions/workflows/tests.yml/badge.svg?branch=3.x)](https://github.com/zingimmick/laravel-flysystem-tos/actions)
+[![Code Coverage](https://codecov.io/gh/zingimmick/laravel-flysystem-tos/branch/3.x/graph/badge.svg)](https://codecov.io/gh/zingimmick/laravel-flysystem-tos)
 [![Latest Stable Version](https://poser.pugx.org/zing/laravel-flysystem-tos/v/stable.svg)](https://packagist.org/packages/zing/laravel-flysystem-tos)
 [![Total Downloads](https://poser.pugx.org/zing/laravel-flysystem-tos/downloads)](https://packagist.org/packages/zing/laravel-flysystem-tos)
 [![Latest Unstable Version](https://poser.pugx.org/zing/laravel-flysystem-tos/v/unstable.svg)](https://packagist.org/packages/zing/laravel-flysystem-tos)
 [![License](https://poser.pugx.org/zing/laravel-flysystem-tos/license)](https://packagist.org/packages/zing/laravel-flysystem-tos)
 
 > **Requires**
-> - **[PHP 8.0+](https://php.net/releases/)**
-> - **[Laravel 9.0+](https://laravel.com/docs/releases)**
+> - **[PHP 8.2+](https://php.net/releases/)**
+> - **[Laravel 12.0+](https://laravel.com/docs/releases)**
 
 ## Version Information
 
 | Version | Illuminate | PHP Version | Status                  |
 |:--------|:-----------|:------------|:------------------------|
-| 2.x     | 9.x        | >= 8.0      | Active support :rocket: |
+| 3.x     | 12.x       | >= 8.2      | Active support :rocket: |
+| 2.x     | 9.x        | >= 8.0      | Active support          |
 | 1.x     | 6.x - 8.x  | >= 7.2      | Active support          |
 
 Require Laravel Flysystem TOS using [Composer](https://getcomposer.org):
